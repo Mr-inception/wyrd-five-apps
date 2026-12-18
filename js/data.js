@@ -56,3 +56,10 @@ export const MESSAGES = [
   { client: "sunrise", from: "us", at: "Tuesday, 11:15 am", sentDaysAgo: 3, text: "Sent the three shoot location options. Let us know which one works for you." },
   { client: "kestrel", from: "client", at: "Yesterday, 6:05 pm", sentDaysAgo: 1, text: "Where is the showroom reel? We need it for the dealer meet on Monday." },
 ];
+
+// The last thing each client said (even if we have replied since)
+export const LAST_SAID = [
+  { client: "northwind", at: "Today, 9:40 am", text: "Can we move the 5G launch film review to Monday? Legal still hasn't signed off the claims slide." },
+  { client: "sunrise", at: "Monday, 4:20 pm", text: "Loved the chai moodboard. Can we see location options before Friday?" },
+  { client: "kestrel", at: "Yesterday, 6:05 pm", text: "Where is the showroom reel? We need it for the dealer meet on Monday." },
+];

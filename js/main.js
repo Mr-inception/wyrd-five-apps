@@ -1,6 +1,7 @@
 import { APPS, ROLES } from "./data.js";
 import { renderDesign } from "./screens/design.js";
 import { renderHome } from "./screens/home.js";
+import { renderClients } from "./screens/client.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -72,6 +73,7 @@ function route() {
 
   if (key === "design-system") return renderDesign(view);
   if (appDef && !role().apps.includes(key)) return renderBlocked(view, appDef);
+    if (key === "clients") return renderClients(view, path.split("/")[2], role().apps);
   if (appDef) return renderPlaceholder(view, appDef.name);
     return renderHome(view, role().apps);
 }

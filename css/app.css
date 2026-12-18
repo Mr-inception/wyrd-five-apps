@@ -34,3 +34,16 @@ a.btn { display: inline-block; text-decoration: none; }
 @media (max-width: 720px) {
   .shell { align-content: start; }
 }
+
+/* Client call */
+.crumbs a { color: var(--text-muted); }
+.call-top { display: grid; grid-template-columns: 2fr 1fr; gap: var(--s-4); }
+.said blockquote { margin: 0 0 var(--s-4); font-size: var(--fs-lg); line-height: 1.35; }
+.stats { display: grid; gap: var(--s-3); }
+.stat--us { border-top: 3px solid var(--info); }
+.stat--client { border-top: 3px solid var(--warn); }
+
+@media (max-width: 720px) {
+  .call-top { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+}
