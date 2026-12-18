@@ -1,0 +1,22 @@
+:root {
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  /* Type scale */
+  --fs-xs: 12px; --fs-sm: 14px; --fs-md: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 40px;
+  --lh-tight: 1.2; --lh-body: 1.5;
+
+  /* Spacing */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+
+  --radius: 10px; --radius-sm: 6px;
+
+  /* Colour */
+  --bg: #f6f7f9; --surface: #ffffff; --surface-2: #eef0f4; --border: #dde1e8;
+  --text: #161a22; --text-muted: #5b6475;
+  --brand: #3b5bdb; --on-brand: #ffffff;
+  --ok: #1f8a4c;     --ok-soft: #e1f4e8;
+  --warn: #9a5b00;   --warn-soft: #fdf0d5;
+  --danger: #c42b2b; --danger-soft: #fbe4e4;
+  --info: #1f6fb2;   --info-soft: #e0eefa;
+}
