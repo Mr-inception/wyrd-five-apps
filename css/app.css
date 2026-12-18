@@ -47,3 +47,13 @@ a.btn { display: inline-block; text-decoration: none; }
   .call-top { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr 1fr; }
 }
+
+/* Compact Home on phone */
+@media (max-width: 720px) {
+  .nav { scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .page { padding-top: var(--s-4); }
+  .cards { display: flex; overflow-x: auto; gap: var(--s-2); padding-bottom: var(--s-1); }
+  .card--link { flex: 0 0 140px; padding: var(--s-3); }
+  .card--link h2 { font-size: var(--fs-lg); }
+}
