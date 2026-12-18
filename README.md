@@ -16,6 +16,8 @@ Part 2 of the Wyrd frontend assignment. One app that holds Projects, Clients, Fi
 - Items are sorted by how late they are, so the thing to do first is on top.
 - Sample data is invented and lives in `js/data.js`.
 - Light theme only for this part, because the brief did not ask for dark.
+- The sample data's "today" is fixed at 18 December 2026 (`TODAY` in `js/data.js`), so every reviewer sees the same numbers.
+- Items that are about a message show "Xd waiting" instead of "Xd late", because nobody missed a deadline there.
 
 ## AI use
 I used Claude to plan the structure and write the HTML, CSS and JavaScript, one step at a time. I ran each step locally, checked it in the browser and phone view, and committed after each step.
