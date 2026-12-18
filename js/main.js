@@ -1,5 +1,6 @@
 import { APPS, ROLES } from "./data.js";
 import { renderDesign } from "./screens/design.js";
+import { renderHome } from "./screens/home.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -72,7 +73,7 @@ function route() {
   if (key === "design-system") return renderDesign(view);
   if (appDef && !role().apps.includes(key)) return renderBlocked(view, appDef);
   if (appDef) return renderPlaceholder(view, appDef.name);
-  return renderPlaceholder(view, "Home");
+    return renderHome(view, role().apps);
 }
 
 $("role").addEventListener("change", (e) => {
