@@ -14,6 +14,7 @@ function collect() {
         title: m.from === "client" ? `Reply to ${c.contact}` : `Waiting for ${c.contact} to reply`,
         detail: `${c.name} · last message ${m.at}`,
         dueIn: -m.sentDaysAgo,
+        since: true,
         waitingOn: m.from === "client" ? "us" : "client",
         href: `#/clients/${m.client}`,
       };
@@ -24,8 +25,8 @@ function collect() {
   ];
 }
 
-function dueTag(d) {
-  if (d < 0) return `<span class="tag tag--danger">${-d}d late</span>`;
+function dueTag(d, since) {
+  if (d < 0) return `<span class="tag tag--danger">${-d}d ${since ? "waiting" : "late"}</span>`;
   if (d === 0) return `<span class="tag tag--warn">Today</span>`;
   return `<span class="tag">In ${d}d</span>`;
 }
@@ -34,7 +35,7 @@ const row = (i) => `
   <tr>
     <td><a href="${i.href}">${i.title}</a><br><span class="hint">${i.detail}</span></td>
     <td>${appName(i.app)}</td>
-    <td>${dueTag(i.dueIn)}</td>
+    <td>${dueTag(i.dueIn,i.since)}</td>
   </tr>`;
 
 function group(title, tagClass, list, emptyText) {

@@ -45,16 +45,6 @@ function renderNav(path) {
   $("role-hint").textContent = `Showing ${allowedApps().length} of ${APPS.length} apps`;
 }
 
-function renderPlaceholder(view, title) {
-  view.innerHTML = `
-    <main class="page stack">
-      <h1>${title}</h1>
-      <div class="empty">
-        <h3>${title} comes next</h3>
-        <p>Navigation and roles work. The content is added in the next steps.</p>
-      </div>
-    </main>`;
-}
 
 function renderBlocked(view, appDef) {
   view.innerHTML = `
@@ -74,9 +64,9 @@ function route() {
 
   if (key === "design-system") return renderDesign(view);
   if (appDef && !role().apps.includes(key)) return renderBlocked(view, appDef);
-    if (key === "clients") return renderClients(view, path.split("/")[2], role().apps);
-    if (appDef) return renderApp(view, key);
-    return renderHome(view, role().apps);
+  if (key === "clients") return renderClients(view, path.split("/")[2], role().apps);
+  if (appDef) return renderApp(view, key);
+  return renderHome(view, role().apps);
 }
 
 $("role").addEventListener("change", (e) => {
